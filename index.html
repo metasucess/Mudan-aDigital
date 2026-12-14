@@ -34,7 +34,11 @@ h1 { font-family:Georgia,serif; font-weight:400; font-size:clamp(2.4rem,6vw,4.8r
 .hero p { max-width:690px; margin:0 auto 30px; color:var(--muted); line-height:1.8; font-size:1.04rem; }
 .msa-presentation { max-width:760px; margin:32px auto; }
 .msa-presentation .label { margin-bottom:12px; }
-.msa-presentation video { display:block; width:100%; height:auto; max-height:70vh; margin:auto; border:1px solid var(--line); background:#000; }
+.msa-presentation .facebook-video {
+  position:relative; width:min(100%,380px); aspect-ratio:9 / 16; margin:auto;
+  overflow:hidden; border:1px solid var(--line); background:#000;
+}
+.msa-presentation .facebook-video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
 .msa-presentation .btn { margin-top:18px; }
 .btn {
   display:inline-block; background:var(--gold); color:#090909; text-decoration:none;
@@ -98,10 +102,13 @@ footer { text-align:center; color:#827b6e; padding:25px 15px; font-size:.78rem; 
   <h1>Enquanto você só rola o feed, outros estão aprendendo a lucrar com ele.</h1>
   <div class="msa-presentation">
     <div class="label">Apresentação do treinamento MSA</div>
-    <video controls preload="metadata" playsinline aria-label="Apresentação em vídeo do treinamento MSA">
-      <source src="Ruth%20area%20de%20Membros.mp4" type="video/mp4">
-      Seu navegador não suporta vídeo HTML5.
-    </video>
+    <div class="facebook-video">
+      <iframe
+        src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1190488930116452%2F&amp;show_text=false&amp;t=0"
+        scrolling="no" allowfullscreen="true"
+        allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+        loading="lazy" title="Vídeo de apresentação"></iframe>
+    </div>
     <a class="btn" href="https://pay.hest.com.br/d9423902-7c5f-4a55-90ee-0a1ee86eb39f" target="_blank" rel="noopener noreferrer">Conhecer o MSA</a>
   </div>
   <p>Achadinhos, treinamentos e oportunidades que eu indico para você dar os primeiros passos no digital, com informação clara e sem promessa mágica.</p>
